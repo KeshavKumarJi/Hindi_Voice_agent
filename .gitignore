@@ -1,0 +1,26 @@
+# Environments
+.env
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Editor configurations
+.vscode/
+.idea/
+
+# Local logs and test audio files
+*.log
+user_voice.wav
+scratch/
+*.wav
